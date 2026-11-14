@@ -1,0 +1,9 @@
+{
+	"required": true,
+	"package": "Template.Mixins",
+	"compatibilityLevel": "JAVA_25",
+	"client": ["ChatRenderingMixin", "LevelRendererMixin"],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
