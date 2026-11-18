@@ -12,7 +12,7 @@ object Keybinds {
     @JvmField var testEnabled = false
     @JvmField val CATEGORY = KeyMapping.Category(Identifier.fromNamespaceAndPath(Template.MOD_ID, Template.MOD_ID))
     @JvmField val TOGGLE_TEST = KeyMapping(
-        "key.${Template.MOD_ID}.toggle_test", InputConstants.Type.KEYBOARD, InputConstants.UNKNOWN.value, CATEGORY
+        "key.${Template.MOD_ID}.toggle_test", InputConstants.Type.KEYSYM, InputConstants.UNKNOWN.value, CATEGORY
     )
 
     @JvmStatic fun register() {
